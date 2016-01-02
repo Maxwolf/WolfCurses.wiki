@@ -51,7 +51,7 @@ The compare.
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/2y07t0wt" target="_blank">Comparer(T).Compare(T, T)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_WolfCurses_Window_2_CompareTo">CompareTo(IWindow)</a></td><td>
 The compare to.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_WolfCurses_Window_2_CompareTo_1">CompareTo(Window(TCommands, TData))</a></td><td>
 The compare to.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals(Object)</a></td><td>
-Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is equal to the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
+Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_WolfCurses_Window_2_Equals">Equals(Window(TCommands, TData))</a></td><td>
 The equals.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_WolfCurses_Window_2_Equals_1">Equals(Window(TCommands, TData), Window(TCommands, TData))</a></td><td>
 The equals.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
