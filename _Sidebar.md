@@ -1,5 +1,5 @@
-- [ Namespaces](G_WolfCurses)
-- [ Namespace](N_WolfCurses)
+- [Overview](G_WolfCurses)
+- [Core](N_WolfCurses)
 - [ArrayExtensions Class](T_WolfCurses_ArrayExtensions)
 - [AttributeExtensions Class](T_WolfCurses_AttributeExtensions)
 - [EnumerableExtension Class](T_WolfCurses_EnumerableExtension)
