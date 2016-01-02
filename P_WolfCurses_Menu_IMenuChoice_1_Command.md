@@ -1,0 +1,29 @@
+# IMenuChoice(*T*).Command Property 
+ 
+
+Gets or sets the command.
+
+**Namespace:**&nbsp;<a href="N_WolfCurses_Menu">WolfCurses.Menu</a><br />**Assembly:**&nbsp;WolfCurses (in WolfCurses.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+T Command { get; set; }
+```
+
+
+#### Property Value
+Type: <a href="T_WolfCurses_Menu_IMenuChoice_1">*T*</a>
+
+## Version Information
+
+
+#### Wolf Curses
+Supported in: 0.1<br />
+
+## See Also
+
+
+#### Reference
+<a href="T_WolfCurses_Menu_IMenuChoice_1">IMenuChoice(T) Interface</a><br /><a href="N_WolfCurses_Menu">WolfCurses.Menu Namespace</a><br />

@@ -1,0 +1,26 @@
+# IForm.OnFormPostCreate Method 
+ 
+
+Fired after the state has been completely attached to the simulation letting the state know it can browse the user data and other properties below it.
+
+**Namespace:**&nbsp;<a href="N_WolfCurses_Form">WolfCurses.Form</a><br />**Assembly:**&nbsp;WolfCurses (in WolfCurses.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+void OnFormPostCreate()
+```
+
+
+## Version Information
+
+
+#### Wolf Curses
+Supported in: 0.1<br />
+
+## See Also
+
+
+#### Reference
+<a href="T_WolfCurses_Form_IForm">IForm Interface</a><br /><a href="N_WolfCurses_Form">WolfCurses.Form Namespace</a><br />
