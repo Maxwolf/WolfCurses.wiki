@@ -31,6 +31,6 @@
 - [DialogResponse Enumeration](T_WolfCurses_Form_Input_DialogResponse)
 - [DialogType Enumeration](T_WolfCurses_Form_Input_DialogType)
 - [InputForm(*T*) Class](T_WolfCurses_Form_Input_InputForm_1)
-- [.Menu Namespace](N_WolfCurses_Menu)
+- [Menu Namespace](N_WolfCurses_Menu)
 - [IMenuChoice(*T*) Interface](T_WolfCurses_Menu_IMenuChoice_1)
  - [MenuChoice(*T*) Class](T_WolfCurses_Menu_MenuChoice_1)
