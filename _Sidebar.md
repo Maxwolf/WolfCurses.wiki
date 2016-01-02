@@ -3,7 +3,7 @@
 - [ArrayExtensions Class](T_WolfCurses_ArrayExtensions)
 - [AttributeExtensions Class](T_WolfCurses_AttributeExtensions)
 - [EnumerableExtension Class](T_WolfCurses_EnumerableExtension)
-- [EnumerableExtension Methods](Methods_T_WolfCurses_EnumerableExtension)
+ - [Methods](Methods_T_WolfCurses_EnumerableExtension)
 - [IModule Interface](T_WolfCurses_IModule)
 - [InputManager Class](T_WolfCurses_InputManager)
 - [ITick Interface](T_WolfCurses_ITick)
